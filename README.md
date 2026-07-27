@@ -4,7 +4,7 @@ I am a student currently learning C, C++, and Data Structures, with a keen inter
 
 - 🌱 I’m currently focused on: **C++ and Data Structures & Algorithms**
 - 🎮 In my free time, I build solo game prototypes using **C#**
-- 📫 How to reach me: LinkedIn:: [https://www.linkedin.com/in/shashank-tayal-2977ba421/], E-mail: [shashanktayal2009@gmail.com].
+- 📫 How to reach me: LinkedIn: [https://www.linkedin.com/in/shashank-tayal-2977ba421/], E-mail: [shashanktayal2009@gmail.com].
 
 ---
 
